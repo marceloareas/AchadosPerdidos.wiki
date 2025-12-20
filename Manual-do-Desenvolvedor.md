@@ -78,8 +78,8 @@ DB_USER=achados-admin
 DB_PORT=5432
 DB_PASSWORD=senhaAchados
 
-MONGO_USER=achados-perdidos-MONGO_USER
-MONGO_PASSWORD=$2a$10$BNWc4Bg7nH7rhUJideryJO4x0KmsS.zmeo5A/Ue6TIdYjpvpBv4k2
+MONGO_USER=achados-perdidos
+MONGO_PASSWORD=Ue6TIdYjpvpBv4k2
 
 SENHA=senhaachadosperdidos
 
